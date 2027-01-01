@@ -1,6 +1,8 @@
-# West Coast New Year Countdown
+# New Year Countdown
 
-A New Year countdown from 2026 to 2027 on Pacific Time, with fireworks over the Golden Gate Bridge at midnight. It is one HTML file with no dependencies.
+A New Year countdown with fireworks at midnight. It is one HTML file with no dependencies. This edition is for the US West Coast: 2026 to 2027 on Pacific Time, over the Golden Gate Bridge.
+
+**[Open the live page](https://janet101.github.io/new-year-countdown/)** or [preview the fireworks](https://janet101.github.io/new-year-countdown/?test=10).
 
 ![Fireworks over the Golden Gate Bridge at midnight](screenshot.jpg)
 
